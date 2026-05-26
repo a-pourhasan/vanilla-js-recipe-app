@@ -1,0 +1,84 @@
+/* meal page background */
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* page wrapper */
+
+.meal-page {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+/* main card */
+
+.meal-container {
+  display: flex;
+  gap: 40px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 28px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* image */
+
+.meal-image {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* content */
+
+.meal-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.meal-info h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+/* category */
+
+.meal-category {
+  color: #a5b4fc;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* description */
+
+.meal-description {
+  color: #cbd5f5;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 420px;
+}
+
+/* back button */
+
+#backBtn {
+  align-self: flex-start;
+  background: #6366f1;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#backBtn:hover {
+  background: #4f46e5;
+}
